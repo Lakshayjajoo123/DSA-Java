@@ -42,12 +42,11 @@ public class MissingNumber {
         //XOR Approach
         int XOR1 = 0;
         int XOR2 = 0;
-        for(int i=0;i<=n;i++){
-            XOR1 ^= i;
-        }
         for(int i=0;i<n;i++){
+            XOR1 ^= i;
             XOR2 ^= nums[i];
         }
+        XOR1 ^= n;
         return XOR1 ^ XOR2;
 
     }
